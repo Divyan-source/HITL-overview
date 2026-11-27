@@ -63,9 +63,3 @@ Open **Stage 06: Guardrails & Safety** in the Tantor Command Center (`Stage06Mod
 - Inspect `flagged` and `blocked` verdicts (`input_verdict`, `output_verdict`, `pii_verdict`, `bias_verdict`) with Zero Data Retention (ZDR) sanitized audit logs.
 
 ---
-
-## Further Reading
-
-- Backend modules: `LLM-OPS/Backend/app/stages/stage06_guardrails_safety/`
-- Analytics API: `LLM-OPS/Backend/app/stages/stage06_guardrails_safety/api/analytics.py`
-- Frontend Workspace: `LLM-OPS/Frontend/src/pages/Stages/Stage-6/Stage06ModelWorkspace.jsx`
